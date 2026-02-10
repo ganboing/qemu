@@ -2441,7 +2441,7 @@ void riscv_cpu_do_interrupt(CPUState *cs)
         }
         env->mepc = env->pc;
         env->mtval = tval;
-        env->mtinst = tinst;
+        env->mtinst = 0/*tinst*/;
 
         /*
          * For RNMI exception, program counter is set to the RNMI exception
